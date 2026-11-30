@@ -1,0 +1,457 @@
+<title>Alec Creator Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#0c0e12">
+<meta name="description" content="Alec Creator: Roblox 3D artist. Props modeled in Blender, built in Roblox Studio, shipped in a live game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..800&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono&display=swap">
+<style>
+/* Layout: a dark screening room. Full-bleed hero loop, then a single column of
+   "reels" where video does the talking and brass spec plates carry the facts. */
+:root {
+  --ink: #0c0e12;        /* page ground: blue-black night */
+  --ink-2: #14171d;      /* raised surface */
+  --line: #262a33;       /* hairlines */
+  --bone: #ebe6dc;       /* primary text */
+  --mute: #9a9ca3;       /* secondary text */
+  --brass: #c9a45c;      /* accent: hotel brass, safe trim */
+  --brass-dim: #7d6a43;
+  --storm: #6fb8b4;      /* tiny secondary: storm teal from the tornado */
+  --f-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Instrument Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --f-mono: "JetBrains Mono", Consolas, "SFMono-Regular", Menlo, monospace;
+  --gutter-l: max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(16px, env(safe-area-inset-right, 0px));
+  --maxw: 1240px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--f-body);
+  font-size: 1rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 20; padding: 10px 14px; background: var(--brass); color: var(--ink); font-weight: 600; border-radius: 3px; text-decoration: none; }
+.skip:focus { top: calc(env(safe-area-inset-top, 0px) + 10px); }
+.wrap { max-width: var(--maxw); margin-inline: auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+
+/* ---------- top bar ---------- */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--ink); }
+.bar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9;
+  background: color-mix(in srgb, var(--ink) 82%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.bar .wrap { display: flex; align-items: center; gap: 24px; padding-block: 12px; }
+.mark { font-family: var(--f-display); font-stretch: 125%; font-weight: 800; letter-spacing: .02em; text-decoration: none; font-size: 1rem; white-space: nowrap; }
+.mark span { color: var(--brass); }
+.bar nav { display: flex; gap: 20px; margin-left: auto; font-size: .875rem; color: var(--mute); }
+.bar nav a { text-decoration: none; }
+.bar nav a:hover { color: var(--bone); }
+.status { font-family: var(--f-mono); font-size: .75rem; color: var(--storm); display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--storm); box-shadow: 0 0 0 3px color-mix(in srgb, var(--storm) 25%, transparent); }
+@media (max-width: 760px) { .bar nav { display: none; } .status { margin-left: auto; } }
+
+/* ---------- hero ---------- */
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--ink-2); }
+.hero video, .hero img.poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; background:
+  linear-gradient(90deg, color-mix(in srgb, var(--ink) 92%, transparent) 0%, color-mix(in srgb, var(--ink) 55%, transparent) 45%, transparent 75%),
+  linear-gradient(0deg, var(--ink) 0%, transparent 35%); }
+@media (max-width: 700px) { .hero::after { background: linear-gradient(0deg, var(--ink) 0%, color-mix(in srgb, var(--ink) 78%, transparent) 55%, color-mix(in srgb, var(--ink) 60%, transparent) 100%); } }
+.hero .wrap { position: relative; z-index: 1; min-height: clamp(460px, 44vw, 620px); display: flex; flex-direction: column; justify-content: flex-end; gap: 22px; padding-block: 56px 44px; }
+.eyebrow { font-family: var(--f-mono); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); }
+h1 {
+  font-family: var(--f-display); font-stretch: 112%; font-weight: 800;
+  font-size: clamp(2.4rem, 5.6vw, 4.6rem); line-height: .98; letter-spacing: -.01em;
+  margin: 0; max-width: 13ch; text-wrap: balance;
+}
+.lede { margin: 0; max-width: 52ch; font-size: clamp(1rem, 1.4vw, 1.15rem); color: color-mix(in srgb, var(--bone) 86%, var(--ink)); }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px;
+  font-weight: 600; font-size: .95rem; text-decoration: none; border-radius: 3px;
+  border: 1px solid var(--brass); background: var(--brass); color: var(--ink); cursor: pointer; font-family: inherit;
+}
+.btn.ghost { background: transparent; color: var(--bone); border-color: color-mix(in srgb, var(--bone) 35%, transparent); }
+.btn:hover { filter: brightness(1.08); }
+.btn.ghost:hover { border-color: var(--bone); }
+
+/* ---------- services ---------- */
+.offer { border-bottom: 1px solid var(--line); }
+.offer .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
+.offer .cell { padding: 26px 22px 28px 0; display: grid; gap: 6px; align-content: start; }
+.offer .cell + .cell { padding-left: 22px; border-left: 1px solid var(--line); }
+.offer .k { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+.offer .v { font-family: var(--f-display); font-stretch: 100%; font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
+.offer .d { color: var(--mute); font-size: .9rem; }
+@media (max-width: 900px) {
+  .offer .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .offer .cell:nth-child(3) { padding-left: 0; border-left: 0; }
+  .offer .cell:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 520px) {
+  .offer .wrap { grid-template-columns: 1fr; }
+  .offer .cell, .offer .cell + .cell { padding: 20px 0; border-left: 0; }
+  .offer .cell + .cell { border-top: 1px solid var(--line); }
+}
+
+/* ---------- sections ---------- */
+section.reel { padding-block: 72px 8px; }
+.head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px 48px; align-items: end; margin-bottom: 28px; }
+.head h2 { font-family: var(--f-display); font-stretch: 118%; font-weight: 800; font-size: clamp(1.7rem, 3.2vw, 2.5rem); line-height: 1.02; margin: 6px 0 0; text-wrap: balance; }
+.head p { margin: 0; color: var(--mute); max-width: 60ch; }
+.head p a { color: var(--bone); text-decoration-color: var(--brass-dim); text-underline-offset: 3px; }
+@media (max-width: 760px) { .head { grid-template-columns: 1fr; } }
+
+.grid { display: grid; gap: 28px 22px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .grid.three, .grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .grid, .grid.three, .grid.four { grid-template-columns: 1fr; } }
+.span2 { grid-column: span 2; }
+@media (max-width: 600px) { .span2 { grid-column: auto; } }
+
+figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.frame { position: relative; aspect-ratio: 16 / 9; max-width: 100%; overflow: hidden; background: var(--ink-2); border: 1px solid var(--line); border-radius: 2px; }
+.frame video, .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.frame.still img { object-fit: contain; }
+.frame .tag { position: absolute; left: 10px; top: 10px; z-index: 1; font-family: var(--f-mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 7px; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--bone); border-radius: 2px; }
+.frame .tag.live { color: var(--storm); }
+figcaption { display: grid; gap: 6px; min-width: 0; }
+.name { font-family: var(--f-display); font-stretch: 105%; font-weight: 700; font-size: 1.1rem; line-height: 1.2; margin: 0; }
+.name a { text-decoration: none; display: inline-block; padding-block: 3px; }
+.name a:hover { color: var(--brass); }
+.what { margin: 0; color: var(--mute); font-size: .92rem; }
+.plate { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.plate > span, .plate > a { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .02em; padding: 3px 7px; border: 1px solid var(--brass-dim); color: var(--brass); border-radius: 2px; text-decoration: none; white-space: nowrap; }
+.plate a:hover { background: color-mix(in srgb, var(--brass) 14%, transparent); }
+
+/* store rows without video */
+.also { margin-top: 30px; border-top: 1px solid var(--line); }
+.also li { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.also ul { margin: 0; padding: 0; }
+.also b { font-family: var(--f-display); font-weight: 700; font-size: 1rem; }
+.also .what { grid-column: 1; }
+.also .go { grid-row: 1 / span 2; grid-column: 2; align-self: center; }
+
+/* ---------- contact ---------- */
+.contact { margin-top: 88px; border-top: 1px solid var(--line); background: var(--ink-2); }
+.contact .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; padding-block: 64px; }
+.contact h2 { font-family: var(--f-display); font-stretch: 118%; font-weight: 800; font-size: clamp(1.8rem, 3.6vw, 2.8rem); line-height: 1; margin: 8px 0 14px; text-wrap: balance; }
+.contact p { color: var(--mute); margin: 0; max-width: 48ch; }
+.links { display: grid; gap: 0; align-content: start; }
+.links .row { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.links .row:first-child { border-top: 1px solid var(--line); }
+.links .k { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); }
+.links .v { font-weight: 600; overflow-wrap: anywhere; user-select: all; }
+.links a.v { text-decoration: none; }
+.links a.v:hover { color: var(--brass); }
+.copy { font-family: var(--f-mono); font-size: .72rem; background: transparent; color: var(--brass); border: 1px solid var(--brass-dim); border-radius: 2px; padding: 5px 9px; cursor: pointer; }
+@media (pointer: coarse) { .copy { min-height: 44px; min-width: 64px; padding: 8px 12px; } .plate a { display: inline-flex; align-items: center; min-height: 32px; padding: 6px 10px; } .name a, .links a.v, .head p a { display: inline-block; padding-block: 6px; } }
+@media (max-width: 800px) { .contact .wrap { grid-template-columns: 1fr; } }
+footer { padding-block: 26px; color: var(--mute); font-size: .8rem; font-family: var(--f-mono); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<a class="skip" href="#hotel-survival">Skip to the work</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top">ALEC<span>/</span>CREATOR</a>
+    <nav aria-label="Sections">
+      <a href="#hotel-survival">Hotel Survival</a>
+      <a href="#sci-fi">Sci-fi props</a>
+      <a href="#environments">Environments</a>
+      <a href="#store">Creator Store</a>
+      <a href="#archive">More props</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="status">Open for commissions</span>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Intro">
+    <img class="poster" src="media/hs05.jpg" alt="" fetchpriority="high">
+    <video src="media/hs05.mp4" poster="media/hs05.jpg" muted loop playsinline autoplay preload="auto" data-hero aria-hidden="true"></video>
+    <div class="wrap">
+      <div class="eyebrow">Roblox 3D artist · Blender → Roblox Studio</div>
+      <h1>Props that ship in a live game.</h1>
+      <p class="lede">I model in Blender, script in Roblox Studio and run my own game, Hotel Survival. You get clean, game-ready props, small themed packs, and props that actually work in game: safes, lights, doors, scanners.</p>
+      <div class="ctas">
+        <a class="btn" href="#contact">Start a commission</a>
+        <a class="btn ghost" href="https://www.roblox.com/games/97649909001477/HOTEL-SURVIVAL" target="_blank" rel="noopener">Play Hotel Survival <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="offer" aria-label="What I make">
+    <div class="wrap">
+      <div class="cell"><span class="k">Single props · from $10</span><span class="v">Lamps, furniture, electronics, sci-fi gadgets</span><span class="d">Low tris, clean topology, ready for Studio. Bigger or scripted props are quoted.</span></div>
+      <div class="cell"><span class="k">Asset packs</span><span class="v">5–10 themed props</span><span class="d">One style across the set.</span></div>
+      <div class="cell"><span class="k">Working props</span><span class="v">Scripted and server-checked</span><span class="d">Dials, prompts, lights synced for every player.</span></div>
+      <div class="cell"><span class="k">Turnaround</span><span class="v">Small props in 24–48 h</span><span class="d">Timelapse of the build on request.</span></div>
+    </div>
+  </section>
+
+  <section class="reel wrap" id="hotel-survival">
+    <div class="head">
+      <div><div class="eyebrow">Live game</div><h2>Hotel Survival</h2></div>
+      <p>A Roblox survival game I design, build and run on my own. Players work the hotel through fires, blackouts and tornadoes. Every prop below was modeled for it and is in the game now. <a href="https://www.roblox.com/games/97649909001477/HOTEL-SURVIVAL" target="_blank" rel="noopener">Open the game <span aria-hidden="true">↗</span></a></p>
+    </div>
+    <div class="grid three">
+      <figure class="piece span2">
+        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/hs02.mp4" poster="media/hs02.jpg" muted loop playsinline preload="none" aria-label="Tornado tearing at boarded windows in Hotel Survival"></video></div>
+        <figcaption><h3 class="name">Tornado vs. boarded windows</h3><p class="what">Players board up the windows before the storm hits; the structure takes real damage.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/hs03.mp4" poster="media/hs03.jpg" muted loop playsinline preload="none" aria-label="Red emergency lighting during a blackout"></video></div>
+        <figcaption><h3 class="name">Blackout, red lights</h3><p class="what">Emergency lighting while someone fixes the breaker.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/tent.mp4" poster="media/tent.jpg" muted loop playsinline preload="none" aria-label="Survival Canopy modeling timelapse ending in game"></video></div>
+        <figcaption><h3 class="name">Survival Canopy</h3><p class="what">Four-leg shelter tool, from blockout to the hotel lobby.</p><div class="plate"><span>Blender</span><span>Roblox Studio</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/torch.mp4" poster="media/torch.jpg" muted loop playsinline preload="none" aria-label="Spectral Torch modeling timelapse ending in game"></video></div>
+        <figcaption><h3 class="name">Spectral Torch</h3><p class="what">Handheld light with an emissive flame, held by a player in game.</p><div class="plate"><span>Blender</span><span>Roblox Studio</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/phone.mp4" poster="media/phone.jpg" muted loop playsinline preload="none" aria-label="Vintage telephone modeling timelapse ending at hotel reception"></video></div>
+        <figcaption><h3 class="name">Reception Phone</h3><p class="what">Vintage rotary telephone for the front desk.</p><div class="plate"><span>Blender</span><span>Roblox Studio</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Modeling</span><video data-src="media/breaker.mp4" poster="media/breaker.jpg" muted loop playsinline preload="none" aria-label="Breaker box modeling timelapse"></video></div>
+        <figcaption><h3 class="name">Breaker Box</h3><p class="what">Fuse panel with switches and conduit, used by the blackout repair.</p><div class="plate"><span>Blender</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/hs07.mp4" poster="media/hs07.jpg" muted loop playsinline preload="none" aria-label="Power restored after fixing the breaker"></video></div>
+        <figcaption><h3 class="name">Breaker fixed, power restored</h3><p class="what">The repair minigame pays off: lights back on, doors working.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_boat.jpg" alt="Wooden rescue boat with a striped canopy and navigation lights" loading="lazy"></div>
+        <figcaption><h3 class="name">Rescue Boat</h3><p class="what">The evacuation boat players escape the flood in, with working nav lights.</p><div class="plate"><span>Roblox Studio</span></div></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reel wrap" id="sci-fi">
+    <div class="head">
+      <div><div class="eyebrow">Wither Technologies</div><h2>Sci-fi props</h2></div>
+      <p>Hard-surface props for my sci-fi facility setting. Modeled in Blender with clean bevels and booleans, built to read well at Roblox camera distance.</p>
+    </div>
+    <div class="grid">
+      <figure class="piece span2">
+        <div class="frame"><span class="tag live">In game · scripted</span><video data-src="media/mri.mp4" poster="media/mri.jpg" muted loop playsinline preload="none" aria-label="MRI scanner running a scan on a player in Wither Technologies"></video></div>
+        <figcaption><h3 class="name">MRI Scanner</h3><p class="what">A working scanner: the bed slides the player in, the rings light up and the scan runs.</p><div class="plate"><span>Blender</span><span>Luau</span><span>Tween + lights</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Modeling</span><video data-src="media/scan.mp4" poster="media/scan.jpg" muted loop playsinline preload="none" aria-label="Security scanner modeling timelapse"></video></div>
+        <figcaption><h3 class="name">Security Scanner</h3><p class="what">Walk-through scanner arch, sized around a Roblox character.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Modeling</span><video data-src="media/disp.mp4" poster="media/disp.jpg" muted loop playsinline preload="none" aria-label="Sci-fi dispenser modeling timelapse"></video></div>
+        <figcaption><h3 class="name">Dispenser</h3><p class="what">Wall dispenser with a lit display panel and pickup slot.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_robot.jpg" alt="Black four-legged droid with a glowing red sensor band" loading="lazy"></div>
+        <figcaption><h3 class="name">Walker Droid</h3><p class="what">Four-legged droid with a sensor visor and a glowing red band.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_microscope.jpg" alt="Sci-fi lab microscope with a ring of blue lights and a touch panel" loading="lazy"></div>
+        <figcaption><h3 class="name">Lab Microscope</h3><p class="what">Chemical microscope with a lit lens array and a touch panel.</p><div class="plate"><span>Blender</span><span>Neon accents</span></div></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reel wrap" id="environments">
+    <div class="head">
+      <div><div class="eyebrow">Builds</div><h2>Streets and interiors</h2></div>
+      <p>Whole spaces, not just props: a brick downtown and furnished rooms, built and lit in Roblox Studio.</p>
+    </div>
+    <div class="grid">
+      <figure class="piece span2">
+        <div class="frame"><img src="media/env_mainstreet.jpg" alt="Downtown street with brick storefronts, a café and parked cars" loading="lazy"></div>
+        <figcaption><h3 class="name">Downtown block</h3><p class="what">Brick storefronts, café terrace, street lamps and parking.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/env_bank.jpg" alt="Two-storey corner building with an awning" loading="lazy"></div>
+        <figcaption><h3 class="name">Corner building</h3><p class="what">Two storeys, awning and street-level shop.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/env_colonial.jpg" alt="Columned colonial building on a brick street" loading="lazy"></div>
+        <figcaption><h3 class="name">Colonial hall</h3><p class="what">Columns, balcony and a staircase entrance.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/env_barber.jpg" alt="Barbershop interior with red chairs and checkered floor" loading="lazy"></div>
+        <figcaption><h3 class="name">Barbershop</h3><p class="what">Furnished interior: chairs, mirrors, framed wall.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/env_lounge.jpg" alt="Wood-panelled lounge with sofas and a patterned rug" loading="lazy"></div>
+        <figcaption><h3 class="name">Lounge</h3><p class="what">Wood panelling, rug and warm ceiling light.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reel wrap" id="store">
+    <div class="head">
+      <div><div class="eyebrow">Roblox Creator Store</div><h2>Assets people buy</h2></div>
+      <p>Drop-in assets and tools I sell on the Creator Store. Each one is modeled, scripted and tested by me, so they work with other players in the server out of the box. <a href="https://create.roblox.com/store/models?creatorName=AlecCreator" target="_blank" rel="noopener">Everything on my Creator Store page <span aria-hidden="true">↗</span></a></p>
+    </div>
+    <div class="grid">
+      <figure class="piece">
+        <div class="frame"><span class="tag">Scripted</span><video data-src="media/safe.mp4" poster="media/safe.jpg" muted loop playsinline preload="none" aria-label="Hotel Safe with Dial promo"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/96800758549619/Hotel-Safe-with-Dial-Combination-Lock-Minigame" target="_blank" rel="noopener">Hotel Safe with Dial <span aria-hidden="true">↗</span></a></h3><p class="what">Combination safe with a sound-accurate dial, puzzle and skill modes, and loot.</p><div class="plate"><span>Model + scripts</span><span>Server-checked</span><a href="https://create.roblox.com/store/asset/96800758549619/Hotel-Safe-with-Dial-Combination-Lock-Minigame" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Scripted</span><video data-src="media/led.mp4" poster="media/led.jpg" muted loop playsinline preload="none" aria-label="LED Light V2 patterns"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">LED Light V2 <span aria-hidden="true">↗</span></a></h3><p class="what">12 individually controlled LEDs, 8 patterns, full color, synced for every player.</p><div class="plate"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_shelf.jpg" alt="Two white modular retail shelf units with three shelves each" loading="lazy"></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/112720934530301/Modular-Retail-Shelf-Pack" target="_blank" rel="noopener">Modular Retail Shelf Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Store shelving in modules: line them up to fill a shop, supermarket or stockroom.</p><div class="plate"><span>Modular</span><a href="https://create.roblox.com/store/asset/112720934530301/Modular-Retail-Shelf-Pack" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_office.jpg" alt="Office interior pack laid out: desk, door, lamps, side tables, planter and ceiling fan" loading="lazy"></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/132523939840575/Ultimate-Modern-Office-Interior-Pack" target="_blank" rel="noopener">Modern Office Interior Pack <span aria-hidden="true">↗</span></a></h3><p class="what">A full office kit: desk, door, lamps, side tables, planter and a ceiling fan in one style.</p><div class="plate"><span>Asset pack</span><a href="https://create.roblox.com/store/asset/132523939840575/Ultimate-Modern-Office-Interior-Pack" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Studio plugin</span><video data-src="media/snap.mp4" poster="media/snap.jpg" muted loop playsinline preload="none" aria-label="Snapwise plugin building spiral staircases"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/136123096846644/Snapwise-Build-Faster" target="_blank" rel="noopener">Snapwise <span aria-hidden="true">↗</span></a></h3><p class="what">My building plugin for Roblox Studio: snap, mirror, rows of copies, spiral stairs, brush select.</p><div class="plate"><span>Luau</span><span>Plugin UI</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Scripted</span><img src="media/studio_firepack.jpg" alt="Fire extinguisher, ceiling smoke detector and red emergency flare" loading="lazy"></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Fire Safety Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Linked smoke detectors, a working extinguisher and an emergency flare, validated on the server.</p><div class="plate"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reel wrap" id="archive">
+    <div class="head">
+      <div><div class="eyebrow">Showroom and archive</div><h2>More props</h2></div>
+      <p>Props from my Studio showroom and from before Hotel Survival. Same workflow: a Blender model, then a version tuned for Roblox.</p>
+    </div>
+    <div class="grid four">
+      <figure class="piece span2">
+        <div class="frame"><video data-src="media/retro.mp4" poster="media/retro.jpg" muted loop playsinline preload="none" aria-label="Retrofuturistic PC modeling"></video></div>
+        <figcaption><h3 class="name">Retrofuturistic PC</h3><p class="what">Terminal, keyboard and gauges.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><video data-src="media/fan.mp4" poster="media/fan.jpg" muted loop playsinline preload="none" aria-label="Turbine fan from Blender to a Roblox room"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/104446680876463/Interactive-SciFi-Turbine-Fan-WT" target="_blank" rel="noopener">Sci-fi Turbine Fan <span aria-hidden="true">↗</span></a></h3><p class="what">From Blender to a lit Roblox room. Interactive, on the Creator Store.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><video data-src="media/lamps.mp4" poster="media/lamps.jpg" muted loop playsinline preload="none" aria-label="Table lamp pack"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/134535266675917/Modular-Table-Lamps-Pack-V1" target="_blank" rel="noopener">Modular Table Lamps Pack <span aria-hidden="true">↗</span></a></h3><p class="what">A matching set of table lamps, on the Creator Store.</p></figcaption>
+      </figure>
+      <figure class="piece span2">
+        <div class="frame still"><img src="media/old_candelabra.jpg" alt="Set of candelabras in brass, black and pink" loading="lazy"></div>
+        <figcaption><h3 class="name">Candelabra Set</h3><p class="what">Variants in brass, black and rose.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame still"><img src="media/old_hospital.jpg" alt="Hospital bed with an IV monitor" loading="lazy"></div>
+        <figcaption><h3 class="name">Hospital Bed</h3><p class="what">Adjustable bed and monitor stand.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><video data-src="media/dj.mp4" poster="media/dj.jpg" muted loop playsinline preload="none" aria-label="DJ console modeling"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/125537101429888/DJ-Console-Retro" target="_blank" rel="noopener">DJ Console Retro <span aria-hidden="true">↗</span></a></h3><p class="what">Decks, faders and pads. Free on the Creator Store.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame still"><img src="media/old_stage.jpg" alt="Two moving-head stage lights" loading="lazy"></div>
+        <figcaption><h3 class="name">Stage Lights</h3><p class="what">Moving-head lights for clubs and events.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame still"><img src="media/old_generator.jpg" alt="Four clay renders of a portable generator" loading="lazy"></div>
+        <figcaption><h3 class="name">Portable Generator</h3><p class="what">Blender clay renders from four angles.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_desk.jpg" alt="Executive desk with a glowing LED edge and a table lamp" loading="lazy"></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/129587093297705/Luxury-Executive-Desk-Modern-RetroFuturistic" target="_blank" rel="noopener">Luxury Executive Desk <span aria-hidden="true">↗</span></a></h3><p class="what">Executive desk with an LED edge strip and a lamp, on the Creator Store.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_stretcher.jpg" alt="Hospital stretcher with side rails and a blue mattress" loading="lazy"></div>
+        <figcaption><h3 class="name">Hospital Stretcher</h3><p class="what">Wheeled stretcher with rails and a raised back.</p></figcaption>
+      </figure>
+      <figure class="piece span2">
+        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/smoke.mp4" poster="media/smoke.jpg" muted loop playsinline preload="none" aria-label="Smoke detector modeled in Blender, textured, then placed in Roblox Studio"></video></div>
+        <figcaption><h3 class="name">Smoke Detector</h3><p class="what">From blockout to baked textures to Roblox: the detector from the Fire Safety Pack.</p><div class="plate"><span>Blender</span><span>Texturing</span><span>Roblox Studio</span></div></figcaption>
+      </figure>
+      <figure class="piece span2">
+        <div class="frame"><span class="tag">Modeling</span><video data-src="media/sconce.mp4" poster="media/sconce.jpg" muted loop playsinline preload="none" aria-label="Wall sconce set modeling timelapse ending on three sconce variants"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/137581685381127/Modular-Wall-Sconce-Pack-4-Versatile-Styles" target="_blank" rel="noopener">Modular Wall Sconce Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Four sconce styles from one base, here the wire-cage version being built.</p><div class="plate"><span>Blender</span><a href="https://create.roblox.com/store/asset/137581685381127/Modular-Wall-Sconce-Pack-4-Versatile-Styles" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-label="Contact">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Commissions</div>
+        <h2>Tell me what you need.</h2>
+        <p>Message me on Discord with the prop list, a reference or two, your deadline and budget (Robux or USD). Small props start at $10; I reply with a price and turnaround. Timezone UTC−5.</p>
+      </div>
+      <div class="links">
+        <div class="row"><span class="k">Discord</span><span class="v">aleccreator</span><button class="copy" type="button" data-copy="aleccreator" aria-label="Copy aleccreator" aria-live="polite">Copy</button></div>
+        <div class="row"><span class="k">Roblox</span><span class="v">aleccreator</span><button class="copy" type="button" data-copy="aleccreator" aria-label="Copy aleccreator" aria-live="polite">Copy</button></div>
+        <div class="row"><span class="k">X</span><a class="v" href="https://x.com/AlecCreator" target="_blank" rel="noopener">@AlecCreator</a><button class="copy" type="button" data-copy="@AlecCreator" aria-label="Copy @AlecCreator" aria-live="polite">Copy</button></div>
+        <div class="row"><span class="k">TikTok</span><a class="v" href="https://www.tiktok.com/@aleccreator" target="_blank" rel="noopener">@aleccreator</a><span></span></div>
+        <div class="row"><span class="k">Store</span><a class="v" href="https://create.roblox.com/store/models?creatorName=AlecCreator" target="_blank" rel="noopener">Creator Store</a><span></span></div>
+        <div class="row"><span class="k">Game</span><a class="v" href="https://www.roblox.com/games/97649909001477/HOTEL-SURVIVAL" target="_blank" rel="noopener">Hotel Survival</a><span></span></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>Alec Creator · Roblox 3D artist</span><span>Made of many things.</span></div></footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hero = document.querySelector("[data-hero]");
+  if (hero && reduce) { hero.removeAttribute("autoplay"); hero.pause(); }
+
+  var vids = Array.prototype.slice.call(document.querySelectorAll("video[data-src]"));
+  function load(v) { if (!v.src) { v.src = v.getAttribute("data-src"); } }
+  function play(v) { load(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+
+  if (reduce) {
+    // No autoplay: play a loop only while the viewer hovers or focuses it.
+    vids.forEach(function (v) {
+      var f = v.closest(".frame"); f.tabIndex = 0;
+      f.addEventListener("mouseenter", function () { play(v); });
+      f.addEventListener("mouseleave", function () { v.pause(); });
+      f.addEventListener("focus", function () { play(v); });
+      f.addEventListener("blur", function () { v.pause(); });
+    });
+  } else if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) play(e.target); else e.target.pause(); });
+    }, { rootMargin: "120px 0px", threshold: 0.2 });
+    vids.forEach(function (v) { io.observe(v); });
+  } else {
+    vids.forEach(play);
+  }
+
+  document.querySelectorAll("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = b.getAttribute("data-copy");
+      var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1600); };
+      try {
+        navigator.clipboard.writeText(t).then(done, function () { select(b); });
+      } catch (e) { select(b); }
+    });
+  });
+  function select(b) {
+    var v = b.parentNode.querySelector(".v"); if (!v) return;
+    var r = document.createRange(); r.selectNodeContents(v);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+})();
+</script>
