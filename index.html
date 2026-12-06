@@ -130,6 +130,9 @@ figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-wi
 .frame.still img { object-fit: contain; }
 .frame .tag { position: absolute; left: 10px; top: 10px; z-index: 1; font-family: var(--f-mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 7px; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--bone); border-radius: 2px; }
 .frame .tag.live { color: var(--storm); }
+.piece.tall { grid-row: span 2; }
+.piece.tall .frame { aspect-ratio: 9 / 16; width: min(100%, 440px); }
+@media (max-width: 600px) { .piece.tall { grid-row: auto; } .piece.tall .frame { width: min(100%, 340px); } }
 figcaption { display: grid; gap: 6px; min-width: 0; }
 .name { font-family: var(--f-display); font-stretch: 105%; font-weight: 700; font-size: 1.1rem; line-height: 1.2; margin: 0; }
 .name a { text-decoration: none; display: inline-block; padding-block: 3px; }
@@ -281,9 +284,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="frame"><span class="tag">Modeling</span><video data-src="media/disp.mp4" poster="media/disp.jpg" muted loop playsinline preload="none" aria-label="Sci-fi dispenser modeling timelapse"></video></div>
         <figcaption><h3 class="name">Dispenser, modeling</h3><p class="what">Wall dispenser with a lit display panel and pickup slot.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
       </figure>
+      <figure class="piece span2">
+        <div class="frame"><span class="tag live">Rigged · in Studio</span><video data-src="media/walker_walk.mp4" poster="media/walker_walk.jpg" muted loop playsinline preload="none" aria-label="Four-legged droid walking on a baseplate in Roblox Studio while the camera circles it"></video></div>
+        <figcaption><h3 class="name">Walker Droid</h3><p class="what">Four-legged droid with a sensor visor and a glowing red band. Modeled, textured and rigged in Blender: 33 meshes, about 13.9k triangles, PBR textures, and a Motor6D rig (hip, knee, ankle per leg) ready to animate.</p><div class="plate"><span>Blender</span><span>Hard surface</span><span>Rig</span><span>PBR</span></div></figcaption>
+      </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_robot.jpg" alt="Black four-legged droid with a glowing red sensor band" loading="lazy"></div>
-        <figcaption><h3 class="name">Walker Droid</h3><p class="what">Four-legged droid with a sensor visor and a glowing red band.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
+        <div class="frame"><img src="media/walker_render_front.jpg" alt="Rendered view of the dark metal droid from the front, red band glowing, on a dark studio floor" loading="lazy"></div>
+        <figcaption><h3 class="name">Walker Droid, render</h3><p class="what">Three-quarter beauty view with worn, painted metal.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/walker_render_legs.jpg" alt="Close-up of the droid's leg joints with bolts, scratches and chipped paint" loading="lazy"></div>
+        <figcaption><h3 class="name">Leg joints, close-up</h3><p class="what">Bolts, plates and chipped paint, baked into the textures.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/walker_render_clay.jpg" alt="White clay render of the droid showing its clean shapes" loading="lazy"></div>
+        <figcaption><h3 class="name">Clay render</h3><p class="what">The shapes with no textures, so you can judge the modeling.</p></figcaption>
       </figure>
       <figure class="piece">
         <div class="frame"><span class="tag">In Studio</span><img src="media/studio_microscope.jpg" alt="Sci-fi lab microscope with a ring of blue lights and a touch panel" loading="lazy"></div>
@@ -327,13 +342,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p>Drop-in assets and tools I sell on the Creator Store. Each one is modeled, scripted and tested by me, so they work with other players in the server out of the box. <a href="https://create.roblox.com/store/models?creatorName=AlecCreator" target="_blank" rel="noopener">Everything on my Creator Store page <span aria-hidden="true">↗</span></a></p>
     </div>
     <div class="grid">
+      <figure class="piece tall">
+        <div class="frame"><span class="tag">Scripted</span><video data-src="media/led_v2_tall.mp4" poster="media/led_v2_tall.jpg" muted loop playsinline preload="none" aria-label="LED Light V2 promo: stage lights with individually controlled LEDs, 8 patterns, full color and motorized tilt"></video></div>
+        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">LED Light V2 <span aria-hidden="true">↗</span></a></h3><p class="what">Stage lights with individually controlled LEDs, 8 patterns, full color and motorized tilt, synced for every player.</p><div class="plate"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
+      </figure>
       <figure class="piece">
         <div class="frame"><span class="tag">Scripted</span><video data-src="media/safe.mp4" poster="media/safe.jpg" muted loop playsinline preload="none" aria-label="Hotel Safe with Dial promo"></video></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/96800758549619/Hotel-Safe-with-Dial-Combination-Lock-Minigame" target="_blank" rel="noopener">Hotel Safe with Dial <span aria-hidden="true">↗</span></a></h3><p class="what">Combination safe with a sound-accurate dial, puzzle and skill modes, and loot.</p><div class="plate"><span>Model + scripts</span><span>Server-checked</span><a href="https://create.roblox.com/store/asset/96800758549619/Hotel-Safe-with-Dial-Combination-Lock-Minigame" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
-      </figure>
-      <figure class="piece">
-        <div class="frame"><span class="tag">Scripted</span><video data-src="media/led.mp4" poster="media/led.jpg" muted loop playsinline preload="none" aria-label="LED Light V2 patterns"></video></div>
-        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">LED Light V2 <span aria-hidden="true">↗</span></a></h3><p class="what">12 individually controlled LEDs, 8 patterns, full color, synced for every player.</p><div class="plate"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
       <figure class="piece">
         <div class="frame"><span class="tag">In Studio</span><img src="media/studio_shelf.jpg" alt="Two white modular retail shelf units with three shelves each" loading="lazy"></div>
@@ -347,7 +362,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="frame"><span class="tag">Studio plugin</span><video data-src="media/snap.mp4" poster="media/snap.jpg" muted loop playsinline preload="none" aria-label="Snapwise plugin building spiral staircases"></video></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/136123096846644/Snapwise-Build-Faster" target="_blank" rel="noopener">Snapwise <span aria-hidden="true">↗</span></a></h3><p class="what">My building plugin for Roblox Studio: snap, mirror, rows of copies, spiral stairs, brush select.</p><div class="plate"><span>Luau</span><span>Plugin UI</span></div></figcaption>
       </figure>
-      <figure class="piece">
+      <figure class="piece span2">
         <div class="frame"><span class="tag">Scripted</span><img src="media/studio_firepack.jpg" alt="Fire extinguisher, ceiling smoke detector and red emergency flare" loading="lazy"></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Fire Safety Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Linked smoke detectors, a working extinguisher and an emergency flare, validated on the server.</p><div class="plate"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
