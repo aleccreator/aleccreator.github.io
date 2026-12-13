@@ -94,7 +94,7 @@ h1 {
 .offer .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
 .offer .cell { padding: 26px 22px 28px 0; display: grid; gap: 6px; align-content: start; }
 .offer .cell + .cell { padding-left: 22px; border-left: 1px solid var(--line); }
-.offer .k { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+.offer .k { font-family: var(--f-mono); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
 .offer .v { font-family: var(--f-display); font-stretch: 100%; font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
 .offer .d { color: var(--mute); font-size: .9rem; }
 @media (max-width: 900px) {
@@ -128,7 +128,7 @@ figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-wi
 .frame { position: relative; aspect-ratio: 16 / 9; max-width: 100%; overflow: hidden; background: var(--ink-2); border: 1px solid var(--line); border-radius: 2px; }
 .frame video, .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .frame.still img { object-fit: contain; }
-.frame .tag { position: absolute; left: 10px; top: 10px; z-index: 1; font-family: var(--f-mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 7px; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--bone); border-radius: 2px; }
+.frame .tag { position: absolute; left: 10px; top: 10px; z-index: 1; font-family: var(--f-mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 7px; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--bone); border-radius: 2px; }
 .frame .tag.live { color: var(--storm); }
 .piece.tall { grid-row: span 2; }
 .piece.tall .frame { aspect-ratio: 9 / 16; width: min(100%, 440px); }
@@ -139,7 +139,7 @@ figcaption { display: grid; gap: 6px; min-width: 0; }
 .name a:hover { color: var(--brass); }
 .what { margin: 0; color: var(--mute); font-size: .92rem; }
 .plate { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
-.plate > span, .plate > a { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .02em; padding: 3px 7px; border: 1px solid var(--brass-dim); color: var(--brass); border-radius: 2px; text-decoration: none; white-space: nowrap; }
+.plate > span, .plate > a { font-family: var(--f-mono); font-size: .75rem; letter-spacing: .02em; padding: 3px 7px; border: 1px solid var(--brass-dim); color: var(--brass); border-radius: 2px; text-decoration: none; white-space: nowrap; }
 .plate a:hover { background: color-mix(in srgb, var(--brass) 14%, transparent); }
 
 /* store rows without video */
@@ -158,11 +158,11 @@ figcaption { display: grid; gap: 6px; min-width: 0; }
 .links { display: grid; gap: 0; align-content: start; }
 .links .row { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .links .row:first-child { border-top: 1px solid var(--line); }
-.links .k { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); }
+.links .k { font-family: var(--f-mono); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); }
 .links .v { font-weight: 600; overflow-wrap: anywhere; user-select: all; }
 .links a.v { text-decoration: none; }
 .links a.v:hover { color: var(--brass); }
-.copy { font-family: var(--f-mono); font-size: .72rem; background: transparent; color: var(--brass); border: 1px solid var(--brass-dim); border-radius: 2px; padding: 5px 9px; cursor: pointer; }
+.copy { font-family: var(--f-mono); font-size: .75rem; background: transparent; color: var(--brass); border: 1px solid var(--brass-dim); border-radius: 2px; padding: 5px 9px; cursor: pointer; }
 @media (pointer: coarse) { .copy { min-height: 44px; min-width: 64px; padding: 8px 12px; } .plate a { display: inline-flex; align-items: center; min-height: 32px; padding: 6px 10px; } .name a, .links a.v, .head p a { display: inline-block; padding-block: 6px; } }
 @media (max-width: 800px) { .contact .wrap { grid-template-columns: 1fr; } }
 footer { padding-block: 26px; color: var(--mute); font-size: .8rem; font-family: var(--f-mono); }
@@ -366,10 +366,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">LED Light V2 <span aria-hidden="true">↗</span></a></h3><p class="what">Stage lights with 12 individually controlled LEDs, 8 patterns, any color and motorized tilt, run from a live control panel on PC and mobile. New Auto mode picks a new pattern and color every 8 seconds. Synced for every player.</p><div class="plate"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_shelf.jpg" alt="Two white modular retail shelf units with three shelves each" loading="lazy"></div>
-        <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/112720934530301/Modular-Retail-Shelf-Pack" target="_blank" rel="noopener">Modular Retail Shelf Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Store shelving in modules: line them up to fill a shop, supermarket or stockroom.</p><div class="plate"><span>Modular</span><a href="https://create.roblox.com/store/asset/112720934530301/Modular-Retail-Shelf-Pack" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
-      </figure>
-      <figure class="piece">
         <div class="frame"><span class="tag">In Studio</span><img src="media/studio_office.jpg" alt="Office interior pack laid out: desk, door, lamps, side tables, planter and ceiling fan" loading="lazy"></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/132523939840575/Ultimate-Modern-Office-Interior-Pack" target="_blank" rel="noopener">Modern Office Interior Pack <span aria-hidden="true">↗</span></a></h3><p class="what">A full office kit: desk, door, lamps, side tables, planter and a ceiling fan in one style.</p><div class="plate"><span>Asset pack</span><a href="https://create.roblox.com/store/asset/132523939840575/Ultimate-Modern-Office-Interior-Pack" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
@@ -377,7 +373,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="frame"><span class="tag">Studio plugin</span><video data-src="media/snap.mp4" poster="media/snap.jpg" muted loop playsinline preload="none" aria-label="Snapwise plugin building spiral staircases"></video></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/136123096846644/Snapwise-Build-Faster" target="_blank" rel="noopener">Snapwise <span aria-hidden="true">↗</span></a></h3><p class="what">My building plugin for Roblox Studio: snap, mirror, rows of copies, spiral stairs, brush select.</p><div class="plate"><span>Luau</span><span>Plugin UI</span></div></figcaption>
       </figure>
-      <figure class="piece">
+      <figure class="piece span2">
         <div class="frame"><span class="tag">Scripted</span><img src="media/studio_firepack.jpg" alt="Fire extinguisher, ceiling smoke detector and red emergency flare" loading="lazy"></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Fire Safety Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Linked smoke detectors, a working extinguisher and an emergency flare, validated on the server.</p><div class="plate"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
