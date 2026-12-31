@@ -129,6 +129,8 @@ figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-wi
 .frame { position: relative; aspect-ratio: 16 / 9; max-width: 100%; overflow: hidden; background: var(--ink-2); border: 1px solid var(--line); border-radius: 2px; }
 .frame video, .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .frame.still img { object-fit: contain; }
+.frame.photo { aspect-ratio: 3 / 2; }
+.grid + .grid { margin-top: 24px; }
 /* vehicle renders: wide line-up on top, 3:2 cells below */
 .piece.wide { grid-column: 1 / -1; }
 .piece.wide .frame { aspect-ratio: 1350 / 576; }
@@ -437,6 +439,20 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <div class="head">
       <div><div class="eyebrow">Showroom and archive</div><h2>More props</h2></div>
       <p>Props from my Studio showroom and from before Hotel Survival. Same workflow: a Blender model, then a version tuned for Roblox.</p>
+    </div>
+    <div class="grid three">
+      <figure class="piece">
+        <div class="frame photo"><img src="media/candelabras.jpg" alt="Black, rose copper and gold candelabras with lit candles in front of a red curtain" loading="lazy"></div>
+        <figcaption><h3 class="name">Candelabras</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame photo"><img src="media/wire_telephone.jpg" alt="Wireframe of an antique telephone lamp, front and back" loading="lazy"></div>
+        <figcaption><h3 class="name">Antique telephone, wireframe</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame photo"><img src="media/wire_candelabra.jpg" alt="Wireframe of a five-arm candelabra" loading="lazy"></div>
+        <figcaption><h3 class="name">Candelabra, wireframe</h3></figcaption>
+      </figure>
     </div>
     <div class="grid four">
       <figure class="piece span2">
