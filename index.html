@@ -130,6 +130,8 @@ figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-wi
 .frame video, .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .frame.still img { object-fit: contain; }
 .frame.photo { aspect-ratio: 3 / 2; }
+.frame.square { aspect-ratio: 1; }
+.frame.four-three { aspect-ratio: 4 / 3; }
 .grid + .grid { margin-top: 24px; }
 /* vehicle renders: wide line-up on top, 3:2 cells below */
 .piece.wide { grid-column: 1 / -1; }
@@ -358,9 +360,33 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="frame"><img src="media/walker_render_clay.jpg" alt="White clay render of the droid showing its clean shapes" loading="lazy"></div>
         <figcaption><h3 class="name">Clay render</h3><p class="what">Just the model, no textures.</p></figcaption>
       </figure>
+    </div>
+    <div class="grid three">
       <figure class="piece">
-        <div class="frame"><img src="media/studio_microscope.jpg" alt="Sci-fi lab microscope with a ring of blue lights and a touch panel" loading="lazy"></div>
-        <figcaption><h3 class="name">Lab Microscope</h3><div class="plate"><span>Blender</span><span>Neon accents</span></div></figcaption>
+        <div class="frame four-three"><img src="media/mri_front.jpg" alt="White MRI scanner with blue light rings in the tunnel, a padded bed and a control stand" loading="lazy"></div>
+        <figcaption><h3 class="name">MRI Scanner, new version</h3><p class="what">Same machine with new textures: 7.2k triangles, a lit status screen and light rings in the tunnel.</p><div class="plate"><span>Blender</span><span>PBR textures</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame four-three"><img src="media/mri_bed.jpg" alt="Padded MRI bed with stitching, warning labels and a small control stand" loading="lazy"></div>
+        <figcaption><h3 class="name">Bed and controls</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame four-three"><img src="media/mri_screen.jpg" alt="Close-up of the MRI status screen with a brain scan and the word READY" loading="lazy"></div>
+        <figcaption><h3 class="name">Status screen</h3></figcaption>
+      </figure>
+    </div>
+    <div class="grid three">
+      <figure class="piece">
+        <div class="frame square"><img src="media/microscope_front.jpg" alt="White and dark blue sci-fi microscope with seven glowing lenses, a blue liquid tank and a touch screen" loading="lazy"></div>
+        <figcaption><h3 class="name">Lab Microscope</h3><p class="what">White metal with purple and blue. 8.4k triangles.</p><div class="plate"><span>Blender</span><span>PBR textures</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame square"><img src="media/microscope_lenses.jpg" alt="Front of the microscope head with seven blue and purple lenses" loading="lazy"></div>
+        <figcaption><h3 class="name">Lens head</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame square"><img src="media/microscope_back.jpg" alt="Back of the microscope with vents, ports and labels" loading="lazy"></div>
+        <figcaption><h3 class="name">Back</h3></figcaption>
       </figure>
     </div>
   </section>
@@ -440,11 +466,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div><div class="eyebrow">Showroom and archive</div><h2>More props</h2></div>
       <p>Props from my Studio showroom and from before Hotel Survival. Same workflow: a Blender model, then a version tuned for Roblox.</p>
     </div>
-    <div class="grid three">
+    <div class="grid">
       <figure class="piece">
-        <div class="frame photo"><img src="media/candelabras.jpg" alt="Black, rose copper and gold candelabras with lit candles in front of a red curtain" loading="lazy"></div>
+        <div class="frame"><img src="media/candle_holders.jpg" alt="Copper, dark red and black candle holders with lit candles on a stone base" loading="lazy"></div>
+        <figcaption><h3 class="name">Candle holder set</h3><p class="what">Three, four and five arms.</p><div class="plate"><span>Blender</span><span>PBR textures</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/candelabras.jpg" alt="Black, rose copper and gold candelabras with lit candles in front of a red curtain" loading="lazy"></div>
         <figcaption><h3 class="name">Candelabras</h3></figcaption>
       </figure>
+    </div>
+    <div class="grid three">
       <figure class="piece">
         <div class="frame photo"><img src="media/wire_telephone.jpg" alt="Wireframe of an antique telephone lamp, front and back" loading="lazy"></div>
         <figcaption><h3 class="name">Antique telephone, wireframe</h3></figcaption>
@@ -452,6 +484,22 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure class="piece">
         <div class="frame photo"><img src="media/wire_candelabra.jpg" alt="Wireframe of a five-arm candelabra" loading="lazy"></div>
         <figcaption><h3 class="name">Candelabra, wireframe</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame photo"><img src="media/wire_retro_computer.jpg" alt="Wireframe of a retro computer with switches, cables and an antenna" loading="lazy"></div>
+        <figcaption><h3 class="name">Retro computer, wireframe</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame photo"><img src="media/wire_desk_lamp.jpg" alt="Wireframe of a jointed desk lamp from two angles" loading="lazy"></div>
+        <figcaption><h3 class="name">Desk lamp, wireframe</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame photo"><img src="media/wire_espresso.jpg" alt="Wireframe of a two-group espresso machine" loading="lazy"></div>
+        <figcaption><h3 class="name">Espresso machine, wireframe</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame photo"><img src="media/wire_crown.jpg" alt="Wireframe of a royal crown with gems" loading="lazy"></div>
+        <figcaption><h3 class="name">Crown, wireframe</h3></figcaption>
       </figure>
     </div>
     <div class="grid four">
