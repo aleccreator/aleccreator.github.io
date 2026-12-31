@@ -133,8 +133,6 @@ figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-wi
 .piece.wide { grid-column: 1 / -1; }
 .piece.wide .frame { aspect-ratio: 1350 / 576; }
 .vehicles .piece:not(.wide) .frame { aspect-ratio: 3 / 2; }
-.frame .tag { position: absolute; left: 10px; top: 10px; z-index: 1; font-family: var(--f-mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 7px; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--bone); border-radius: 2px; }
-.frame .tag.live { color: var(--storm); }
 .piece.tall { grid-row: span 2; }
 .piece.tall .frame { aspect-ratio: 9 / 16; width: min(100%, 440px); }
 @media (max-width: 600px) { .piece.tall { grid-row: auto; } .piece.tall .frame { width: min(100%, 340px); } }
@@ -228,31 +226,31 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid">
       <figure class="piece span2">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/town_square.jpg" alt="Red brick town hall with a white clock tower at night, full moon behind it and street lamps in front" loading="lazy"></div>
+        <div class="frame"><img src="media/town_square.jpg" alt="Red brick town hall with a white clock tower at night, full moon behind it and street lamps in front" loading="lazy"></div>
         <figcaption><h3 class="name">Town hall and clock tower</h3><p class="what">The main landmark. You see the tower from most streets, and the inside is furnished too.</p><div class="plate"><span>Exterior</span><span>Night lighting</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/town_bakery.jpg" alt="Corner brick building with a bakery and a coffee shop, striped awning and lit windows" loading="lazy"></div>
+        <div class="frame"><img src="media/town_bakery.jpg" alt="Corner brick building with a bakery and a coffee shop, striped awning and lit windows" loading="lazy"></div>
         <figcaption><h3 class="name">Bakery and coffee corner</h3><p class="what">Two shops in one brick building, with bread in the window and its own signs.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/town_market.jpg" alt="Market stalls with striped awnings, string lights and a bandstand under big trees" loading="lazy"></div>
+        <div class="frame"><img src="media/town_market.jpg" alt="Market stalls with striped awnings, string lights and a bandstand under big trees" loading="lazy"></div>
         <figcaption><h3 class="name">Night market</h3><p class="what">Stalls, string lights and a bandstand at the edge of the park.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/town_treeshop.jpg" alt="Shop interior with a tree growing through it, star lamps, bookshelves and a framed town map" loading="lazy"></div>
+        <div class="frame"><img src="media/town_treeshop.jpg" alt="Shop interior with a tree growing through it, star lamps, bookshelves and a framed town map" loading="lazy"></div>
         <figcaption><h3 class="name">The tree shop</h3><p class="what">A tree grows through the shop and its branches hold up the shelves.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/town_hall_stairs.jpg" alt="Grand staircase with red carpet leading to a stained glass window of a moon over a river" loading="lazy"></div>
+        <div class="frame"><img src="media/town_hall_stairs.jpg" alt="Grand staircase with red carpet leading to a stained glass window of a moon over a river" loading="lazy"></div>
         <figcaption><h3 class="name">Town hall stairs</h3><p class="what">Marble steps, carpet rods and a stained glass window on the landing.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/town_autorepair.jpg" alt="Auto repair garage with fuel pumps and a parked motorcycle at night" loading="lazy"></div>
+        <div class="frame"><img src="media/town_autorepair.jpg" alt="Auto repair garage with fuel pumps and a parked motorcycle at night" loading="lazy"></div>
         <figcaption><h3 class="name">Auto repair</h3><p class="what">Garage, office and fuel pumps, with a motorcycle parked outside.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/town_cemetery.jpg" alt="Iron cemetery gate with a tree in its arch, stone pillars, mist and a full moon" loading="lazy"></div>
+        <div class="frame"><img src="media/town_cemetery.jpg" alt="Iron cemetery gate with a tree in its arch, stone pillars, mist and a full moon" loading="lazy"></div>
         <figcaption><h3 class="name">Cemetery gate</h3><p class="what">Wrought iron, stone pillars, a willow and low mist.</p></figcaption>
       </figure>
     </div>
@@ -265,19 +263,19 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid three vehicles">
       <figure class="piece wide">
-        <div class="frame"><span class="tag">Render</span><img src="media/veh_family.jpg" alt="Eight low-poly vehicles in two rows: SUV, van, ambulance, tow truck, hatchback, sedan, police car and pickup" loading="lazy"></div>
+        <div class="frame"><img src="media/veh_family.jpg" alt="Eight low-poly vehicles in two rows: SUV, van, ambulance, tow truck, hatchback, sedan, police car and pickup" loading="lazy"></div>
         <figcaption><h3 class="name">Town cars</h3><p class="what">SUV, van, ambulance, tow truck, hatchback, sedan, police car and pickup.</p><div class="plate"><span>Blender</span><span>Set of 8</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Render</span><img src="media/veh_motorcycle.jpg" alt="Plum and cream classic motorcycle with spoked wheels and its headlamp on" loading="lazy"></div>
+        <div class="frame"><img src="media/veh_motorcycle.jpg" alt="Plum and cream classic motorcycle with spoked wheels and its headlamp on" loading="lazy"></div>
         <figcaption><h3 class="name">Motorcycle</h3><p class="what">Spoked wheels, finned engine and a leather seat.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Render</span><img src="media/veh_ambulance.jpg" alt="Back of an ambulance with the doors open, showing a stretcher, cabinets and medical bags" loading="lazy"></div>
+        <div class="frame"><img src="media/veh_ambulance.jpg" alt="Back of an ambulance with the doors open, showing a stretcher, cabinets and medical bags" loading="lazy"></div>
         <figcaption><h3 class="name">Ambulance interior</h3><p class="what">The back doors open onto a fitted cabin with a stretcher.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Render</span><img src="media/veh_helicopter.jpg" alt="Navy and gold rescue helicopter on a helipad" loading="lazy"></div>
+        <div class="frame"><img src="media/veh_helicopter.jpg" alt="Navy and gold rescue helicopter on a helipad" loading="lazy"></div>
         <figcaption><h3 class="name">Rescue helicopter</h3><p class="what">Modeled for Hotel Survival, with a cabin and seats inside.</p></figcaption>
       </figure>
     </div>
@@ -290,39 +288,39 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid three">
       <figure class="piece span2">
-        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/hs02.mp4" poster="media/hs02.jpg" muted loop playsinline preload="none" aria-label="Tornado tearing at boarded windows in Hotel Survival"></video></div>
+        <div class="frame"><video data-src="media/hs02.mp4" poster="media/hs02.jpg" muted loop playsinline preload="none" aria-label="Tornado tearing at boarded windows in Hotel Survival"></video></div>
         <figcaption><h3 class="name">Tornado vs. boarded windows</h3><p class="what">Players board up the windows before the storm hits; the structure takes real damage.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/hs03.mp4" poster="media/hs03.jpg" muted loop playsinline preload="none" aria-label="Red emergency lighting during a blackout"></video></div>
+        <div class="frame"><video data-src="media/hs03.mp4" poster="media/hs03.jpg" muted loop playsinline preload="none" aria-label="Red emergency lighting during a blackout"></video></div>
         <figcaption><h3 class="name">Blackout, red lights</h3><p class="what">Emergency lighting while someone fixes the breaker.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/tent.mp4" poster="media/tent.jpg" muted loop playsinline preload="none" aria-label="Survival Canopy modeling timelapse ending in game"></video></div>
+        <div class="frame"><video data-src="media/tent.mp4" poster="media/tent.jpg" muted loop playsinline preload="none" aria-label="Survival Canopy modeling timelapse ending in game"></video></div>
         <figcaption><h3 class="name">Survival Canopy</h3><p class="what">Four-leg shelter tool, from blockout to the hotel lobby.</p><div class="plate"><span>Blender</span><span>Roblox Studio</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/torch.mp4" poster="media/torch.jpg" muted loop playsinline preload="none" aria-label="Spectral Torch modeling timelapse ending in game"></video></div>
+        <div class="frame"><video data-src="media/torch.mp4" poster="media/torch.jpg" muted loop playsinline preload="none" aria-label="Spectral Torch modeling timelapse ending in game"></video></div>
         <figcaption><h3 class="name">Spectral Torch</h3><p class="what">Handheld light with an emissive flame, held by a player in game.</p><div class="plate"><span>Blender</span><span>Roblox Studio</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/phone.mp4" poster="media/phone.jpg" muted loop playsinline preload="none" aria-label="Vintage telephone modeling timelapse ending at hotel reception"></video></div>
+        <div class="frame"><video data-src="media/phone.mp4" poster="media/phone.jpg" muted loop playsinline preload="none" aria-label="Vintage telephone modeling timelapse ending at hotel reception"></video></div>
         <figcaption><h3 class="name">Reception Phone</h3><p class="what">Vintage rotary telephone for the front desk.</p><div class="plate"><span>Blender</span><span>Roblox Studio</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Modeling</span><video data-src="media/breaker.mp4" poster="media/breaker.jpg" muted loop playsinline preload="none" aria-label="Breaker box modeling timelapse"></video></div>
+        <div class="frame"><video data-src="media/breaker.mp4" poster="media/breaker.jpg" muted loop playsinline preload="none" aria-label="Breaker box modeling timelapse"></video></div>
         <figcaption><h3 class="name">Breaker Box</h3><p class="what">Fuse panel with switches and conduit, used by the blackout repair.</p><div class="plate"><span>Blender</span></div></figcaption>
       </figure>
       <figure class="piece span2">
-        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/hs07.mp4" poster="media/hs07.jpg" muted loop playsinline preload="none" aria-label="Power restored after fixing the breaker"></video></div>
+        <div class="frame"><video data-src="media/hs07.mp4" poster="media/hs07.jpg" muted loop playsinline preload="none" aria-label="Power restored after fixing the breaker"></video></div>
         <figcaption><h3 class="name">Breaker fixed, power restored</h3><p class="what">The repair minigame pays off: lights back on, doors working.</p></figcaption>
       </figure>
       <figure class="piece span2">
-        <div class="frame"><span class="tag">Render</span><img src="media/hs_generator.jpg" alt="Green and brass generator with a large copper-wound wheel, gauges and a switchboard" loading="lazy"></div>
+        <div class="frame"><img src="media/hs_generator.jpg" alt="Green and brass generator with a large copper-wound wheel, gauges and a switchboard" loading="lazy"></div>
         <figcaption><h3 class="name">Basement generator</h3><p class="what">Copper windings, gauges and a switchboard, all in the hotel's green and brass.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Render</span><img src="media/hs_boiler.jpg" alt="Green and brass steam boiler with a glowing firebox and a pressure gauge" loading="lazy"></div>
+        <div class="frame"><img src="media/hs_boiler.jpg" alt="Green and brass steam boiler with a glowing firebox and a pressure gauge" loading="lazy"></div>
         <figcaption><h3 class="name">Hotel boiler</h3><p class="what">Same set: firebox, pressure gauge and copper pipes.</p><div class="plate"><span>Blender</span></div></figcaption>
       </figure>
     </div>
@@ -335,11 +333,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid">
       <figure class="piece">
-        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/bab_build.mp4" poster="media/bab_build.jpg" muted loop playsinline preload="none" aria-label="Players building a block fort in Build and Betray, then blowing it up"></video></div>
+        <div class="frame"><video data-src="media/bab_build.mp4" poster="media/bab_build.jpg" muted loop playsinline preload="none" aria-label="Players building a block fort in Build and Betray, then blowing it up"></video></div>
         <figcaption><h3 class="name">Build it, then blow it up</h3><p class="what">Server-validated block placement, then the hunt: bombs break what everyone built.</p><div class="plate"><span>Luau</span><span>Building system</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/bab_hunt.mp4" poster="media/bab_hunt.jpg" muted loop playsinline preload="none" aria-label="Hunters and survivors fighting with bombs and crossbows in Build and Betray"></video></div>
+        <div class="frame"><video data-src="media/bab_hunt.mp4" poster="media/bab_hunt.jpg" muted loop playsinline preload="none" aria-label="Hunters and survivors fighting with bombs and crossbows in Build and Betray"></video></div>
         <figcaption><h3 class="name">The hunt</h3><p class="what">Bombs, crossbows and a last-survivor finish, synced for every player in the server.</p><div class="plate"><span>Luau</span><span>Combat</span></div></figcaption>
       </figure>
     </div>
@@ -352,35 +350,35 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid">
       <figure class="piece span2">
-        <div class="frame"><span class="tag live">In game · scripted</span><video data-src="media/wt_mri_lighting_modes.mp4" poster="media/wt_mri_lighting_modes.jpg" muted loop playsinline preload="none" aria-label="MRI scan room: the scanner rings pulse, then the room lighting switches to purple"></video></div>
+        <div class="frame"><video data-src="media/wt_mri_lighting_modes.mp4" poster="media/wt_mri_lighting_modes.jpg" muted loop playsinline preload="none" aria-label="MRI scan room: the scanner rings pulse, then the room lighting switches to purple"></video></div>
         <figcaption><h3 class="name">MRI Scanner</h3><p class="what">A working scan room: the rings pulse during the scan, then the whole room switches lighting mode.</p><div class="plate"><span>Blender</span><span>Luau</span><span>Lighting</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag live">In game · scripted</span><video data-src="media/wt_mri_tunnel_view.mp4" poster="media/wt_mri_tunnel_view.jpg" muted loop playsinline preload="none" aria-label="First-person view from inside the MRI tunnel as the rings change color"></video></div>
+        <div class="frame"><video data-src="media/wt_mri_tunnel_view.mp4" poster="media/wt_mri_tunnel_view.jpg" muted loop playsinline preload="none" aria-label="First-person view from inside the MRI tunnel as the rings change color"></video></div>
         <figcaption><h3 class="name">Inside the scanner</h3><p class="what">First-person from the bed: the rings change color as the scan runs.</p><div class="plate"><span>Luau</span><span>Tween + lights</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag live">In game · scripted</span><video data-src="media/wt_spectral_monitor.mp4" poster="media/wt_spectral_monitor.jpg" muted loop playsinline preload="none" aria-label="MRI control screen showing a spectral scan readout"></video></div>
+        <div class="frame"><video data-src="media/wt_spectral_monitor.mp4" poster="media/wt_spectral_monitor.jpg" muted loop playsinline preload="none" aria-label="MRI control screen showing a spectral scan readout"></video></div>
         <figcaption><h3 class="name">Spectral Monitor</h3><p class="what">The control screen that reads out the scan, in the facility's UI style.</p><div class="plate"><span>UI</span><span>Luau</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag live">In game · scripted</span><video data-src="media/wt_compound_injector_request.mp4" poster="media/wt_compound_injector_request.jpg" muted loop playsinline preload="none" aria-label="Player requests a compound at a wall injector unit and injects it"></video></div>
+        <div class="frame"><video data-src="media/wt_compound_injector_request.mp4" poster="media/wt_compound_injector_request.jpg" muted loop playsinline preload="none" aria-label="Player requests a compound at a wall injector unit and injects it"></video></div>
         <figcaption><h3 class="name">Compound Injector</h3><p class="what">Request a dose at the wall unit, take it and inject yourself.</p><div class="plate"><span>Model + scripts</span><span>Tool</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag live">In game · scripted</span><video data-src="media/wt_ghost_phase_dispenser.mp4" poster="media/wt_ghost_phase_dispenser.jpg" muted loop playsinline preload="none" aria-label="Translucent ghost-phase player at the compound dispenser under red light"></video></div>
+        <div class="frame"><video data-src="media/wt_ghost_phase_dispenser.mp4" poster="media/wt_ghost_phase_dispenser.jpg" muted loop playsinline preload="none" aria-label="Translucent ghost-phase player at the compound dispenser under red light"></video></div>
         <figcaption><h3 class="name">Ghost Phase</h3><p class="what">One compound turns the player translucent: ghost phase, with the dispenser on red alert.</p><div class="plate"><span>Luau</span><span>VFX</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Modeling</span><video data-src="media/scan.mp4" poster="media/scan.jpg" muted loop playsinline preload="none" aria-label="Security scanner modeling timelapse"></video></div>
+        <div class="frame"><video data-src="media/scan.mp4" poster="media/scan.jpg" muted loop playsinline preload="none" aria-label="Security scanner modeling timelapse"></video></div>
         <figcaption><h3 class="name">Security Scanner</h3><p class="what">Walk-through scanner arch, sized around a Roblox character.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Modeling</span><video data-src="media/disp.mp4" poster="media/disp.jpg" muted loop playsinline preload="none" aria-label="Sci-fi dispenser modeling timelapse"></video></div>
+        <div class="frame"><video data-src="media/disp.mp4" poster="media/disp.jpg" muted loop playsinline preload="none" aria-label="Sci-fi dispenser modeling timelapse"></video></div>
         <figcaption><h3 class="name">Dispenser, modeling</h3><p class="what">Wall dispenser with a lit display panel and pickup slot.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
       </figure>
       <figure class="piece span2">
-        <div class="frame"><span class="tag live">Rigged · in Studio</span><video data-src="media/walker_walk.mp4" poster="media/walker_walk.jpg" muted loop playsinline preload="none" aria-label="Four-legged droid walking on a baseplate in Roblox Studio while the camera circles it"></video></div>
+        <div class="frame"><video data-src="media/walker_walk.mp4" poster="media/walker_walk.jpg" muted loop playsinline preload="none" aria-label="Four-legged droid walking on a baseplate in Roblox Studio while the camera circles it"></video></div>
         <figcaption><h3 class="name">Walker Droid</h3><p class="what">Four-legged droid with a sensor visor and a glowing red band. Modeled, textured and rigged in Blender: 33 meshes, about 13.9k triangles, PBR textures, and a Motor6D rig (hip, knee, ankle per leg) ready to animate.</p><div class="plate"><span>Blender</span><span>Hard surface</span><span>Rig</span><span>PBR</span></div></figcaption>
       </figure>
       <figure class="piece">
@@ -396,7 +394,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <figcaption><h3 class="name">Clay render</h3><p class="what">The shapes with no textures, so you can judge the modeling.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_microscope.jpg" alt="Sci-fi lab microscope with a ring of blue lights and a touch panel" loading="lazy"></div>
+        <div class="frame"><img src="media/studio_microscope.jpg" alt="Sci-fi lab microscope with a ring of blue lights and a touch panel" loading="lazy"></div>
         <figcaption><h3 class="name">Lab Microscope</h3><p class="what">Chemical microscope with a lit lens array and a touch panel.</p><div class="plate"><span>Blender</span><span>Neon accents</span></div></figcaption>
       </figure>
     </div>
@@ -426,19 +424,19 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid">
       <figure class="piece tall">
-        <div class="frame"><span class="tag">Scripted</span><video data-src="media/led_v2_tall.mp4" poster="media/led_v2_tall.jpg" muted loop playsinline preload="none" aria-label="LED Light V2 promo: stage lights with 12 individually controlled LEDs, 8 patterns, any color, motorized tilt, a live control panel and the new Auto mode"></video></div>
+        <div class="frame"><video data-src="media/led_v2_tall.mp4" poster="media/led_v2_tall.jpg" muted loop playsinline preload="none" aria-label="LED Light V2 promo: stage lights with 12 individually controlled LEDs, 8 patterns, any color, motorized tilt, a live control panel and the new Auto mode"></video></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">LED Light V2 <span aria-hidden="true">↗</span></a></h3><p class="what">Stage lights with 12 individually controlled LEDs, 8 patterns, any color and motorized tilt, run from a live control panel on PC and mobile. New Auto mode picks a new pattern and color every 8 seconds. Synced for every player.</p><div class="plate"><a href="https://create.roblox.com/store/asset/110147037146373/Interactive-LED-Linear-Stage-Light-V2" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_office.jpg" alt="Office interior pack laid out: desk, door, lamps, side tables, planter and ceiling fan" loading="lazy"></div>
+        <div class="frame"><img src="media/studio_office.jpg" alt="Office interior pack laid out: desk, door, lamps, side tables, planter and ceiling fan" loading="lazy"></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/132523939840575/Ultimate-Modern-Office-Interior-Pack" target="_blank" rel="noopener">Modern Office Interior Pack <span aria-hidden="true">↗</span></a></h3><p class="what">A full office kit: desk, door, lamps, side tables, planter and a ceiling fan in one style.</p><div class="plate"><span>Asset pack</span><a href="https://create.roblox.com/store/asset/132523939840575/Ultimate-Modern-Office-Interior-Pack" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">Studio plugin</span><video data-src="media/snap.mp4" poster="media/snap.jpg" muted loop playsinline preload="none" aria-label="Snapwise plugin building spiral staircases"></video></div>
+        <div class="frame"><video data-src="media/snap.mp4" poster="media/snap.jpg" muted loop playsinline preload="none" aria-label="Snapwise plugin building spiral staircases"></video></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/136123096846644/Snapwise-Build-Faster" target="_blank" rel="noopener">Snapwise <span aria-hidden="true">↗</span></a></h3><p class="what">My building plugin for Roblox Studio: snap, mirror, rows of copies, spiral stairs, brush select.</p><div class="plate"><span>Luau</span><span>Plugin UI</span></div></figcaption>
       </figure>
       <figure class="piece span2">
-        <div class="frame"><span class="tag">Scripted</span><img src="media/studio_firepack.jpg" alt="Fire extinguisher, ceiling smoke detector and red emergency flare" loading="lazy"></div>
+        <div class="frame"><img src="media/studio_firepack.jpg" alt="Fire extinguisher, ceiling smoke detector and red emergency flare" loading="lazy"></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Fire Safety Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Linked smoke detectors, a working extinguisher and an emergency flare, validated on the server.</p><div class="plate"><a href="https://create.roblox.com/store/asset/100059135878703/Fire-Safety-Pack-Extinguisher-Detector" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
     </div>
@@ -471,15 +469,15 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/125537101429888/DJ-Console-Retro" target="_blank" rel="noopener">DJ Console Retro <span aria-hidden="true">↗</span></a></h3><p class="what">Decks, faders and pads. Free on the Creator Store.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_desk.jpg" alt="Executive desk with a glowing LED edge and a table lamp" loading="lazy"></div>
+        <div class="frame"><img src="media/studio_desk.jpg" alt="Executive desk with a glowing LED edge and a table lamp" loading="lazy"></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/129587093297705/Luxury-Executive-Desk-Modern-RetroFuturistic" target="_blank" rel="noopener">Luxury Executive Desk <span aria-hidden="true">↗</span></a></h3><p class="what">Executive desk with an LED edge strip and a lamp, on the Creator Store.</p></figcaption>
       </figure>
       <figure class="piece span2">
-        <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/smoke.mp4" poster="media/smoke.jpg" muted loop playsinline preload="none" aria-label="Smoke detector modeled in Blender, textured, then placed in Roblox Studio"></video></div>
+        <div class="frame"><video data-src="media/smoke.mp4" poster="media/smoke.jpg" muted loop playsinline preload="none" aria-label="Smoke detector modeled in Blender, textured, then placed in Roblox Studio"></video></div>
         <figcaption><h3 class="name">Smoke Detector</h3><p class="what">From blockout to baked textures to Roblox: the detector from the Fire Safety Pack.</p><div class="plate"><span>Blender</span><span>Texturing</span><span>Roblox Studio</span></div></figcaption>
       </figure>
       <figure class="piece span2">
-        <div class="frame"><span class="tag">Modeling</span><video data-src="media/sconce.mp4" poster="media/sconce.jpg" muted loop playsinline preload="none" aria-label="Wall sconce set modeling timelapse ending on three sconce variants"></video></div>
+        <div class="frame"><video data-src="media/sconce.mp4" poster="media/sconce.jpg" muted loop playsinline preload="none" aria-label="Wall sconce set modeling timelapse ending on three sconce variants"></video></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/137581685381127/Modular-Wall-Sconce-Pack-4-Versatile-Styles" target="_blank" rel="noopener">Modular Wall Sconce Pack <span aria-hidden="true">↗</span></a></h3><p class="what">Four sconce styles from one base, here the wire-cage version being built.</p><div class="plate"><span>Blender</span><a href="https://create.roblox.com/store/asset/137581685381127/Modular-Wall-Sconce-Pack-4-Versatile-Styles" target="_blank" rel="noopener">Creator Store <span aria-hidden="true">↗</span></a></div></figcaption>
       </figure>
     </div>
@@ -492,7 +490,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid">
       <figure class="piece tall">
-        <div class="frame"><span class="tag">Clothing</span><video data-src="media/pants_tall.mp4" poster="media/pants_tall.jpg" muted loop playsinline preload="none" aria-label="Pants promo: an avatar walking through different games, each step showing a different custom sole design"></video></div>
+        <div class="frame"><video data-src="media/pants_tall.mp4" poster="media/pants_tall.jpg" muted loop playsinline preload="none" aria-label="Pants promo: an avatar walking through different games, each step showing a different custom sole design"></video></div>
         <figcaption><h3 class="name">Sole Pants collection</h3><p class="what">One cut per step across the desert, the hotel and the city, so every sole design shows. Poison Vial is the favourite.</p><div class="plate"><span>2D clothing</span><span>Video edit</span></div></figcaption>
       </figure>
     </div>
