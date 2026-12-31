@@ -7,7 +7,7 @@
 <title>Alec Creator Portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="theme-color" content="#0c0e12">
-<meta name="description" content="Alec Creator: Roblox 3D artist. Props modeled in Blender, built in Roblox Studio, shipped in a live game.">
+<meta name="description" content="Alec Creator: Roblox 3D artist. Towns, interiors, vehicles and props modeled in Blender and built in Roblox Studio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..800&family=Instrument+Sans:wght@400;600&family=JetBrains+Mono&display=swap">
@@ -62,7 +62,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .bar nav a:hover { color: var(--bone); }
 .status { font-family: var(--f-mono); font-size: .75rem; color: var(--storm); display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--storm); box-shadow: 0 0 0 3px color-mix(in srgb, var(--storm) 25%, transparent); }
-@media (max-width: 760px) { .bar nav { display: none; } .status { margin-left: auto; } }
+.bar nav a { white-space: nowrap; }
+@media (max-width: 1200px) { .bar nav { display: none; } .status { margin-left: auto; } }
 
 /* ---------- hero ---------- */
 .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--ink-2); }
@@ -128,6 +129,10 @@ figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-wi
 .frame { position: relative; aspect-ratio: 16 / 9; max-width: 100%; overflow: hidden; background: var(--ink-2); border: 1px solid var(--line); border-radius: 2px; }
 .frame video, .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .frame.still img { object-fit: contain; }
+/* vehicle renders: wide line-up on top, 3:2 cells below */
+.piece.wide { grid-column: 1 / -1; }
+.piece.wide .frame { aspect-ratio: 1350 / 576; }
+.vehicles .piece:not(.wide) .frame { aspect-ratio: 3 / 2; }
 .frame .tag { position: absolute; left: 10px; top: 10px; z-index: 1; font-family: var(--f-mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 7px; background: color-mix(in srgb, var(--ink) 80%, transparent); color: var(--bone); border-radius: 2px; }
 .frame .tag.live { color: var(--storm); }
 .piece.tall { grid-row: span 2; }
@@ -173,15 +178,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 </head>
 <body>
 
-<a class="skip" href="#hotel-survival">Skip to the work</a>
+<a class="skip" href="#mystwood">Skip to the work</a>
 <header class="bar">
   <div class="wrap">
     <a class="mark" href="#top">ALEC<span>/</span>CREATOR</a>
     <nav aria-label="Sections">
+      <a href="#mystwood">Mystwood</a>
+      <a href="#vehicles">Vehicles</a>
       <a href="#hotel-survival">Hotel Survival</a>
       <a href="#build-and-betray">Build &amp; Betray</a>
       <a href="#sci-fi">Sci-fi props</a>
-      <a href="#environments">Environments</a>
       <a href="#store">Creator Store</a>
       <a href="#archive">More props</a>
       <a href="#clothing">Clothing</a>
@@ -198,7 +204,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <div class="wrap">
       <div class="eyebrow">Roblox 3D artist &amp; Luau scripter · Blender → Roblox Studio</div>
       <h1>Props that ship in a live game.</h1>
-      <p class="lede">I model in Blender, script in Roblox Studio and run my own live games, Hotel Survival and Build &amp; Betray. You get clean, game-ready props, small themed packs, and props that actually work in game: lights, doors, scanners.</p>
+      <p class="lede">I model in Blender, script in Roblox Studio and run my own live games, Hotel Survival and Build &amp; Betray. You get clean, game-ready props, streets and furnished interiors, vehicles, and props that actually work in game: lights, doors, scanners.</p>
       <div class="ctas">
         <a class="btn" href="#contact">Start a commission</a>
         <a class="btn ghost" href="https://www.roblox.com/games/97649909001477/HOTEL-SURVIVAL" target="_blank" rel="noopener">Play Hotel Survival <span aria-hidden="true">↗</span></a>
@@ -215,10 +221,72 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
   </section>
 
+  <section class="reel wrap" id="mystwood">
+    <div class="head">
+      <div><div class="eyebrow">In development</div><h2>Secrets of Mystwood</h2></div>
+      <p>A small town I'm building for my next game, with shops, a market, a town hall and rooms you can walk into. Built with Blender and Roblox Studio. These are Studio shots of the map as it is now.</p>
+    </div>
+    <div class="grid">
+      <figure class="piece span2">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/town_square.jpg" alt="Red brick town hall with a white clock tower at night, full moon behind it and street lamps in front" loading="lazy"></div>
+        <figcaption><h3 class="name">Town hall and clock tower</h3><p class="what">The main landmark. You see the tower from most streets, and the inside is furnished too.</p><div class="plate"><span>Exterior</span><span>Night lighting</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/town_bakery.jpg" alt="Corner brick building with a bakery and a coffee shop, striped awning and lit windows" loading="lazy"></div>
+        <figcaption><h3 class="name">Bakery and coffee corner</h3><p class="what">Two shops in one brick building, with bread in the window and its own signs.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/town_market.jpg" alt="Market stalls with striped awnings, string lights and a bandstand under big trees" loading="lazy"></div>
+        <figcaption><h3 class="name">Night market</h3><p class="what">Stalls, string lights and a bandstand at the edge of the park.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/town_treeshop.jpg" alt="Shop interior with a tree growing through it, star lamps, bookshelves and a framed town map" loading="lazy"></div>
+        <figcaption><h3 class="name">The tree shop</h3><p class="what">A tree grows through the shop and its branches hold up the shelves.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/town_hall_stairs.jpg" alt="Grand staircase with red carpet leading to a stained glass window of a moon over a river" loading="lazy"></div>
+        <figcaption><h3 class="name">Town hall stairs</h3><p class="what">Marble steps, carpet rods and a stained glass window on the landing.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/town_autorepair.jpg" alt="Auto repair garage with fuel pumps and a parked motorcycle at night" loading="lazy"></div>
+        <figcaption><h3 class="name">Auto repair</h3><p class="what">Garage, office and fuel pumps, with a motorcycle parked outside.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">In Studio</span><img src="media/town_cemetery.jpg" alt="Iron cemetery gate with a tree in its arch, stone pillars, mist and a full moon" loading="lazy"></div>
+        <figcaption><h3 class="name">Cemetery gate</h3><p class="what">Wrought iron, stone pillars, a willow and low mist.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reel wrap" id="vehicles">
+    <div class="head">
+      <div><div class="eyebrow">Hard surface</div><h2>Vehicles</h2></div>
+      <p>Cars, a motorcycle and a rescue helicopter, sized for Roblox characters. The cars share one style, so they look right parked next to each other.</p>
+    </div>
+    <div class="grid three vehicles">
+      <figure class="piece wide">
+        <div class="frame"><span class="tag">Render</span><img src="media/veh_family.jpg" alt="Eight low-poly vehicles in two rows: SUV, van, ambulance, tow truck, hatchback, sedan, police car and pickup" loading="lazy"></div>
+        <figcaption><h3 class="name">Town cars</h3><p class="what">SUV, van, ambulance, tow truck, hatchback, sedan, police car and pickup.</p><div class="plate"><span>Blender</span><span>Set of 8</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Render</span><img src="media/veh_motorcycle.jpg" alt="Plum and cream classic motorcycle with spoked wheels and its headlamp on" loading="lazy"></div>
+        <figcaption><h3 class="name">Motorcycle</h3><p class="what">Spoked wheels, finned engine and a leather seat.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Render</span><img src="media/veh_ambulance.jpg" alt="Back of an ambulance with the doors open, showing a stretcher, cabinets and medical bags" loading="lazy"></div>
+        <figcaption><h3 class="name">Ambulance interior</h3><p class="what">The back doors open onto a fitted cabin with a stretcher.</p></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Render</span><img src="media/veh_helicopter.jpg" alt="Navy and gold rescue helicopter on a helipad" loading="lazy"></div>
+        <figcaption><h3 class="name">Rescue helicopter</h3><p class="what">Modeled for Hotel Survival, with a cabin and seats inside.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section class="reel wrap" id="hotel-survival">
     <div class="head">
       <div><div class="eyebrow">Live game</div><h2>Hotel Survival</h2></div>
-      <p>A Roblox survival game I design, build and run on my own. Players work the hotel through fires, blackouts and tornadoes. Every prop below was modeled for it and is in the game now. <a href="https://www.roblox.com/games/97649909001477/HOTEL-SURVIVAL" target="_blank" rel="noopener">Open the game <span aria-hidden="true">↗</span></a></p>
+      <p>A Roblox survival game I design, build and run on my own. Players work the hotel through fires, blackouts and tornadoes. The props below were modeled for it. <a href="https://www.roblox.com/games/97649909001477/HOTEL-SURVIVAL" target="_blank" rel="noopener">Open the game <span aria-hidden="true">↗</span></a></p>
     </div>
     <div class="grid three">
       <figure class="piece span2">
@@ -248,6 +316,14 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure class="piece span2">
         <div class="frame"><span class="tag live">Gameplay</span><video data-src="media/hs07.mp4" poster="media/hs07.jpg" muted loop playsinline preload="none" aria-label="Power restored after fixing the breaker"></video></div>
         <figcaption><h3 class="name">Breaker fixed, power restored</h3><p class="what">The repair minigame pays off: lights back on, doors working.</p></figcaption>
+      </figure>
+      <figure class="piece span2">
+        <div class="frame"><span class="tag">Render</span><img src="media/hs_generator.jpg" alt="Green and brass generator with a large copper-wound wheel, gauges and a switchboard" loading="lazy"></div>
+        <figcaption><h3 class="name">Basement generator</h3><p class="what">Copper windings, gauges and a switchboard, all in the hotel's green and brass.</p><div class="plate"><span>Blender</span><span>Hard surface</span></div></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><span class="tag">Render</span><img src="media/hs_boiler.jpg" alt="Green and brass steam boiler with a glowing firebox and a pressure gauge" loading="lazy"></div>
+        <figcaption><h3 class="name">Hotel boiler</h3><p class="what">Same set: firebox, pressure gauge and copper pipes.</p><div class="plate"><span>Blender</span></div></figcaption>
       </figure>
     </div>
   </section>
@@ -328,22 +404,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   <section class="reel wrap" id="environments">
     <div class="head">
-      <div><div class="eyebrow">Builds</div><h2>Streets and interiors</h2></div>
-      <p>Whole spaces, not just props: a brick downtown and furnished rooms, built and lit in Roblox Studio.</p>
+      <div><div class="eyebrow">Builds</div><h2>More interiors</h2></div>
+      <p>Two earlier rooms, furnished and lit in Roblox Studio.</p>
     </div>
     <div class="grid">
-      <figure class="piece span2">
-        <div class="frame"><img src="media/env_mainstreet.jpg" alt="Downtown street with brick storefronts, a café and parked cars" loading="lazy"></div>
-        <figcaption><h3 class="name">Downtown block</h3><p class="what">Brick storefronts, café terrace, street lamps and parking.</p></figcaption>
-      </figure>
-      <figure class="piece">
-        <div class="frame"><img src="media/env_bank.jpg" alt="Two-storey corner building with an awning" loading="lazy"></div>
-        <figcaption><h3 class="name">Corner building</h3><p class="what">Two storeys, awning and street-level shop.</p></figcaption>
-      </figure>
-      <figure class="piece">
-        <div class="frame"><img src="media/env_colonial.jpg" alt="Columned colonial building on a brick street" loading="lazy"></div>
-        <figcaption><h3 class="name">Colonial hall</h3><p class="what">Columns, balcony and a staircase entrance.</p></figcaption>
-      </figure>
       <figure class="piece">
         <div class="frame"><img src="media/env_barber.jpg" alt="Barbershop interior with red chairs and checkered floor" loading="lazy"></div>
         <figcaption><h3 class="name">Barbershop</h3><p class="what">Furnished interior: chairs, mirrors, framed wall.</p></figcaption>
@@ -403,28 +467,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <figcaption><h3 class="name">Candelabra Set</h3><p class="what">Variants in brass, black and rose.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame still"><img src="media/old_hospital.jpg" alt="Hospital bed with an IV monitor" loading="lazy"></div>
-        <figcaption><h3 class="name">Hospital Bed</h3><p class="what">Adjustable bed and monitor stand.</p></figcaption>
-      </figure>
-      <figure class="piece">
         <div class="frame"><video data-src="media/dj.mp4" poster="media/dj.jpg" muted loop playsinline preload="none" aria-label="DJ console modeling"></video></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/125537101429888/DJ-Console-Retro" target="_blank" rel="noopener">DJ Console Retro <span aria-hidden="true">↗</span></a></h3><p class="what">Decks, faders and pads. Free on the Creator Store.</p></figcaption>
       </figure>
       <figure class="piece">
-        <div class="frame still"><img src="media/old_stage.jpg" alt="Two moving-head stage lights" loading="lazy"></div>
-        <figcaption><h3 class="name">Stage Lights</h3><p class="what">Moving-head lights for clubs and events.</p></figcaption>
-      </figure>
-      <figure class="piece">
-        <div class="frame still"><img src="media/old_generator.jpg" alt="Four clay renders of a portable generator" loading="lazy"></div>
-        <figcaption><h3 class="name">Portable Generator</h3><p class="what">Blender clay renders from four angles.</p></figcaption>
-      </figure>
-      <figure class="piece">
         <div class="frame"><span class="tag">In Studio</span><img src="media/studio_desk.jpg" alt="Executive desk with a glowing LED edge and a table lamp" loading="lazy"></div>
         <figcaption><h3 class="name"><a href="https://create.roblox.com/store/asset/129587093297705/Luxury-Executive-Desk-Modern-RetroFuturistic" target="_blank" rel="noopener">Luxury Executive Desk <span aria-hidden="true">↗</span></a></h3><p class="what">Executive desk with an LED edge strip and a lamp, on the Creator Store.</p></figcaption>
-      </figure>
-      <figure class="piece">
-        <div class="frame"><span class="tag">In Studio</span><img src="media/studio_stretcher.jpg" alt="Hospital stretcher with side rails and a blue mattress" loading="lazy"></div>
-        <figcaption><h3 class="name">Hospital Stretcher</h3><p class="what">Wheeled stretcher with rails and a raised back.</p></figcaption>
       </figure>
       <figure class="piece span2">
         <div class="frame"><span class="tag">Blender → in game</span><video data-src="media/smoke.mp4" poster="media/smoke.jpg" muted loop playsinline preload="none" aria-label="Smoke detector modeled in Blender, textured, then placed in Roblox Studio"></video></div>
