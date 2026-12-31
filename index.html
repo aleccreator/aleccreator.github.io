@@ -154,6 +154,7 @@ figcaption { display: grid; gap: 6px; min-width: 0; }
 .also .go { grid-row: 1 / span 2; grid-column: 2; align-self: center; }
 
 /* ---------- contact ---------- */
+.offer.steps { border-bottom: 0; margin-top: 8px; }
 .contact { margin-top: 88px; border-top: 1px solid var(--line); background: var(--ink-2); }
 .contact .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; padding-block: 64px; }
 .contact h2 { font-family: var(--f-display); font-stretch: 118%; font-weight: 800; font-size: clamp(1.8rem, 3.6vw, 2.8rem); line-height: 1; margin: 8px 0 14px; text-wrap: balance; }
@@ -369,10 +370,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="grid">
       <figure class="piece wide">
-        <div class="frame"><img src="media/env_cemetery.jpg" alt="Iron cemetery gate with a tree in its arch, stone pillars, mist and a full moon" loading="lazy"></div>
-        <figcaption><h3 class="name">Cemetery gate</h3></figcaption>
-      </figure>
-      <figure class="piece wide">
         <div class="frame"><img src="media/env_bakery.jpg" alt="Corner brick building with a bakery and a coffee shop at night" loading="lazy"></div>
         <figcaption><h3 class="name">Bakery and coffee corner</h3></figcaption>
       </figure>
@@ -463,6 +460,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="frame"><video data-src="media/pants_tall.mp4" poster="media/pants_tall.jpg" muted loop playsinline preload="none" aria-label="Pants promo: an avatar walking through different games, each step showing a different custom sole design"></video></div>
         <figcaption><h3 class="name">Sole Pants collection</h3><p class="what">One cut per step across the desert, the hotel and the city, so every sole design shows. Poison Vial is the favourite.</p><div class="plate"><span>2D clothing</span><span>Video edit</span></div></figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="reel wrap" id="how">
+    <div class="head">
+      <div><div class="eyebrow">Commissions</div><h2>How I work</h2></div>
+      <p>Same steps for one prop or a full pack.</p>
+    </div>
+  </section>
+  <section class="offer steps" aria-label="How I work, step by step">
+    <div class="wrap">
+      <div class="cell"><span class="k">1</span><span class="v">You tell me what you need</span><span class="d">Discord or email. If you have references, send them.</span></div>
+      <div class="cell"><span class="k">2</span><span class="v">We agree on a price</span><span class="d">Fixed price and a date before I start. Over $50, half goes up front.</span></div>
+      <div class="cell"><span class="k">3</span><span class="v">You see it while I build it</span><span class="d">I send you pictures along the way. Two rounds of changes are included.</span></div>
+      <div class="cell"><span class="k">4</span><span class="v">You get the files</span><span class="d">You pay the rest and I deliver it ready for Roblox Studio.</span></div>
     </div>
   </section>
 
