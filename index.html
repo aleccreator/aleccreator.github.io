@@ -137,6 +137,8 @@ figure.piece { margin: 0; display: grid; gap: 12px; align-content: start; min-wi
 .piece.wide { grid-column: 1 / -1; }
 .piece.wide .frame { aspect-ratio: 1350 / 576; }
 .vehicles .piece:not(.wide) .frame { aspect-ratio: 3 / 2; }
+.cafe .piece .frame { aspect-ratio: 9 / 16; }
+@media (max-width: 600px) { .cafe .grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; } }
 .piece.tall { grid-row: span 2; }
 .piece.tall .frame { aspect-ratio: 9 / 16; width: min(100%, 440px); }
 @media (max-width: 600px) { .piece.tall { grid-row: auto; } .piece.tall .frame { width: min(100%, 340px); } }
@@ -451,6 +453,31 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure class="piece">
         <div class="frame"><img src="media/env_lounge.jpg" alt="Wood-panelled lounge with sofas and a patterned rug" loading="lazy"></div>
         <figcaption><h3 class="name">Lounge</h3></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="reel wrap cafe" id="cafe">
+    <div class="head">
+      <div><div class="eyebrow">Beyond games</div><h2>Photorealistic café</h2></div>
+      <p>Stills from a concept ad. Everything you see is 3D: the coffee, the food, the flowers and the table.</p>
+    </div>
+    <div class="grid four">
+      <figure class="piece">
+        <div class="frame"><img src="media/cafe_pour.jpg" alt="Coffee being poured into a white cup on a saucer" loading="lazy"></div>
+        <figcaption><h3 class="name">First pour</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/cafe_pancakes.jpg" alt="Syrup running down a stack of pancakes with berries" loading="lazy"></div>
+        <figcaption><h3 class="name">Pancakes and syrup</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/cafe_table.jpg" alt="Vase of pink flowers beside a steaming cup on a wooden table" loading="lazy"></div>
+        <figcaption><h3 class="name">Table by the window</h3></figcaption>
+      </figure>
+      <figure class="piece">
+        <div class="frame"><img src="media/cafe_top.jpg" alt="Pancakes and a latte seen from above" loading="lazy"></div>
+        <figcaption><h3 class="name">From above</h3></figcaption>
       </figure>
     </div>
   </section>
